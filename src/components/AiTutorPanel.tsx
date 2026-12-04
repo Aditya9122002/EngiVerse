@@ -163,7 +163,7 @@ export function AiTutorPanel() {
             id={`${idPrefix}-tutor-level`}
             value={level}
             onChange={(e) => setLevel(e.target.value as TutorLevel)}
-            className="mt-1 min-h-[38px] w-full rounded-lg border border-slate-300 bg-white px-2.5 text-xs font-semibold text-slate-800 focus:border-blue-500 focus:outline-none"
+            className="mt-1 min-h-[44px] w-full rounded-lg border border-slate-300 bg-white px-2.5 text-xs font-semibold text-slate-800 focus:border-blue-500 focus:outline-none"
           >
             <option value="Beginner">Beginner</option>
             <option value="Intermediate">Intermediate</option>
@@ -180,7 +180,7 @@ export function AiTutorPanel() {
             id={`${idPrefix}-tutor-language`}
             value={language}
             onChange={(e) => setLanguage(e.target.value as TutorLanguage)}
-            className="mt-1 min-h-[38px] w-full rounded-lg border border-slate-300 bg-white px-2.5 text-xs font-semibold text-slate-800 focus:border-blue-500 focus:outline-none"
+            className="mt-1 min-h-[44px] w-full rounded-lg border border-slate-300 bg-white px-2.5 text-xs font-semibold text-slate-800 focus:border-blue-500 focus:outline-none"
           >
             <option value="English">English</option>
             <option value="Hindi">Hindi (हिन्दी)</option>
@@ -190,14 +190,14 @@ export function AiTutorPanel() {
       </div>
 
       {/* Quick-Start Chips */}
-      <div className="flex gap-2 overflow-x-auto border-b border-slate-100 px-3 py-2">
+      <div className="flex gap-2 overflow-x-auto border-b border-slate-100 px-3 py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:flex-wrap md:overflow-visible">
         {quickPrompts.map((q) => (
           <button
             key={q}
             type="button"
             disabled={isStreaming}
             onClick={() => sendMessage(q)}
-            className="shrink-0 rounded-full border border-blue-200 bg-blue-50 px-3 py-1.5 text-xs font-medium text-blue-700 hover:bg-blue-100 disabled:opacity-50"
+            className="inline-flex min-h-[44px] shrink-0 items-center rounded-full border border-blue-200 bg-blue-50 px-3.5 py-2 text-xs font-medium text-blue-700 hover:bg-blue-100 disabled:opacity-50"
           >
             {q}
           </button>
@@ -289,7 +289,7 @@ export function AiTutorPanel() {
           onChange={(e) => setInput(e.target.value)}
           placeholder={`Ask in ${language}...`}
           aria-label="Ask the AI Tutor a question"
-          className="min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:outline-none"
+          className="min-h-[44px] min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:outline-none"
         />
         <button
           type="submit"

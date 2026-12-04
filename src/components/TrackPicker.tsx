@@ -118,7 +118,7 @@ export function TrackPicker() {
                       "Teach me CRC-16 from beginner to intermediate level"
                     )
                   }
-                  className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-blue-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-blue-700 shadow-2xs transition hover:bg-blue-600 hover:text-white disabled:opacity-50"
+                  className="inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-blue-300 bg-white px-3.5 py-2 text-xs font-semibold text-blue-700 shadow-2xs transition hover:bg-blue-600 hover:text-white disabled:opacity-50"
                 >
                   <Sparkles className="h-3.5 w-3.5 shrink-0" />
                   Teach me CRC-16 from beginner to intermediate level
